@@ -4,6 +4,18 @@ I build developer tools, desktop apps, and things that run on tiny hardware.
 
 A few things I’ve been building.
 
+## [Icepick](https://github.com/1905/icepick)
+
+<a href="https://github.com/1905/icepick">
+  <img src="https://raw.githubusercontent.com/1905/1905/master/media/icepick-banner.png" width="100%" alt="Icepick — Private uncensored LLMs on rented NVIDIA GPUs, up to 666 tok/s">
+</a>
+
+Rent an NVIDIA GPU on RunPod, Vast.ai, or Lium.io from $0.18/hr, run uncensored Qwen4 or Muse over an encrypted SSH tunnel, and connect any OpenAI-compatible coding tool to a local endpoint. Includes a native GPUI desktop app, CLI, and custom `llama.cpp` CUDA engine.
+
+Rust · GPUI · Custom llama.cpp · CUDA · MIT
+
+[Repository ↗](https://github.com/1905/icepick) · [Download](https://github.com/1905/icepick/releases)
+
 ## [Stylus](https://github.com/1905/stylus-spotify-mini-player)
 
 <a href="https://github.com/1905/stylus-spotify-mini-player">
@@ -15,22 +27,6 @@ A small Spotify player for macOS with built-in playback, a menu-bar player, and 
 Rust · Tauri · librespot
 
 [Repository ↗](https://github.com/1905/stylus-spotify-mini-player) · [Download](https://github.com/1905/stylus-spotify-mini-player/releases)
-
-## [Lobocode](https://github.com/1905/lobocode)
-
-<p align="center">
-  <a href="https://github.com/1905/lobocode">
-    <img src="https://raw.githubusercontent.com/1905/lobocode/master/assets/panel_ready.png" width="340" alt="Lobocode showing a ready API endpoint and shutdown controls">
-  </a>
-</p>
-
-<sub>Screenshot uses sample performance data.</sub>
-
-Run Qwen on a rented GPU from a Mac app. Lobocode provisions the instance, connects over SSH, and serves an OpenAI-compatible API on your computer.
-
-Rust · Tauri · RunPod / Vast.ai
-
-[Repository ↗](https://github.com/1905/lobocode) · [Download](https://github.com/1905/lobocode/releases)
 
 ## [Pac-Man on ESP32](https://github.com/1905/pacman-esp32)
 
